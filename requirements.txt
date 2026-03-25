@@ -1,0 +1,4 @@
+apache-tvm-ffi
+jinja2
+numpy
+triton
